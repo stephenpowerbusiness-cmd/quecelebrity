@@ -246,5 +246,20 @@ export const ARTICLES: Article[] = [
       "It is the exact kind of cross-channel magic television rarely pulls off anymore—two buddies who defined cool on screen and accidentally left a permanent track on the family record player.",
     ],
   },
+  {
+    slug: "last-call-the-a-team-80s-saturday-night-tv-comfort",
+    title: "Last Call: Why The A-Team Turned a Black GMC Van and a Cigar Into Pure 80s Comfort Television",
+    category: "Fame & Culture",
+    date: "Dec 25, 2026",
+    readTime: "3 min read",
+    excerpt: "Before prestige television demanded bleak antiheroes, Hannibal, Face, B.A., and Murdock proved that four renegades with a welding torch and a plan coming together was all Saturday night ever needed.",
+    content: [
+      "Long before streaming algorithms served up ten-hour psychological puzzles, Saturday-night television ran on a much simpler promise: a black-and-red GMC Vandura screeching around a corner, a brassy Mike Post theme song, and four outlaws who could turn a barn full of scrap metal into an armored tank before the final commercial break.",
+      "Created by Stephen J. Cannell and Frank Lupo, The A-Team never pretended to be gritty realism. George Peppard’s John 'Hannibal' Smith—complete with silver hair, leather gloves, and a trademark cigar—treated every impossible rescue like a chess match he had already won three moves earlier.",
+      "Around him sat the sharpest character chemistry of the decade: Dirk Benedict’s Templeton 'Faceman' Peck talking his way past any velvet rope, Dwight Schultz’s 'Howling Mad' Murdock bringing pure cartoon anarchy, and Mr. T’s B.A. Baracus anchoring the screen with gold chains, a mohawk, and an immortal refusal to get on an airplane.",
+      "What made the show timeless wasn’t the explosions—half the charm was watching jeeps flip through the air while everyone walked away dusting off their jackets. It was the warmth of a found family that looked out for ordinary people when nobody else would.",
+      "Four decades later, 'I love it when a plan comes together' remains one of television’s finest closing lines—a reminder that great entertainment doesn’t always need to be heavy to stay unforgettable."
+    ]
+  },
 
 ];
