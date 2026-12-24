@@ -279,4 +279,37 @@ export const ARTICLES: Article[] = [
       "Four decades later, 'I love it when a plan comes together' remains one of television’s finest closing lines—a reminder that great entertainment doesn’t always need to be heavy to stay unforgettable.",
     ],
   },
+    {
+    slug: "pierce-brosnan-why-hollywoods-ultimate-gentleman-never-goes-out-of-style",
+    sport: "Fame & Culture",
+    headline: "Why Pierce Brosnan Remains Hollywood’s Ultimate Gentleman—Three Decades After Redefining Cool",
+    summary: "From Remington Steele and GoldenEye to his sharp modern crime-drama renaissance, Pierce Brosnan’s effortless screen presence proves that classic charisma never expires.",
+    author: "QueCelebrity Desk",
+    publishedAt: "Dec 25, 2026",
+    readTime: "4 min read",
+    slides: [
+      {
+        tag: "THE TIMELESS APPEAL",
+        title: "Effortless Cool Without the Noise",
+        body: "Decades after his 1990s breakout, Pierce Brosnan still commands every frame with tailored poise and wry humor.",
+      },
+      {
+        tag: "THE BOND BENCHMARK",
+        title: "From Remington Steele to GoldenEye",
+        body: "After surviving a decade of near-misses, Brosnan stepped into the tuxedo in 1995 and modernized an icon.",
+      },
+      {
+        tag: "THE THIRD ACT",
+        title: "Silver-Haired Gravitas",
+        body: "From The Thomas Crown Affair to prestige crime drama, he turned maturity into his sharpest screen asset.",
+      },
+    ],
+    content: [
+      "Scroll through social media on any given week and a familiar sight keeps resurfacing across film clips, style boards, and red-carpet roundups: Pierce Brosnan stepping onto a premiere carpet in a razor-sharp suit, looking as effortlessly composed at seventy-three as he did stepping out of a Monte Carlo casino in 1995.",
+      "In an entertainment landscape obsessed with loud reinvention, Brosnan’s enduring appeal comes from doing the exact opposite. He has spent four decades perfecting a rare screen register—equal parts old-school tailoring, dry Irish wit, and a quiet edge that makes every scene feel weighted.",
+      "Long before GoldenEye revived the James Bond franchise for a new generation, Brosnan earned his stripes as the tuxedoed detective in Remington Steele, proving he could carry both light comedy and classic intrigue without breaking a sweat. When a scheduling twist famously delayed his 007 debut by nearly ten years, he waited it out and delivered one of the sharpest introductions in cinema history.",
+      "Even more impressive is what came after the tuxedo. Rather than clinging to a single signature role, Brosnan leaned straight into self-aware charm in The Thomas Crown Affair, embraced theatrical joy in Mamma Mia!, and quietly carved out a formidable late-career lane playing seasoned power brokers and silver-haired strategists in modern crime dramas.",
+      "Off screen, his grounded devotion to painting, ocean conservation, and a multi-decade marriage has only reinforced his standing as one of Hollywood’s genuine class acts—reminding modern audiences that true star power never has to shout to hold the room.",
+    ],
+  },
 ];
