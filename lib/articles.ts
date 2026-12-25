@@ -29,6 +29,139 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
+ 
+ {
+    slug: "last-call-the-a-team-80s-saturday-night-tv-comfort",
+    sport: "Fame & Culture",
+    headline: "Last Call: Why The A-Team Turned a Black GMC Van and a Cigar Into Pure 80s Comfort Television",
+    summary: "Before prestige television demanded bleak antiheroes, Hannibal, Face, B.A., and Murdock proved that four renegades with a welding torch and a plan coming together was all Saturday night ever needed.",
+    author: "QueCelebrity Desk",
+    publishedAt: "Dec 25, 2026",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "LAST CALL • ISSUE 03",
+        title: "Saturday Night Comfort TV",
+        body: "Before ten-hour streaming puzzles, a black-and-red GMC Vandura and a brassy theme song ruled the weekend.",
+      },
+      {
+        tag: "THE CREW",
+        title: "Four Icons, Zero Cynicism",
+        body: "Hannibal’s silver hair, Faceman’s charm, Murdock’s chaos, and B.A.’s gold chains created effortless chemistry.",
+      },
+      {
+        tag: "THE LEGACY",
+        title: "When a Plan Comes Together",
+        body: "Four decades later, The A-Team proves great television doesn’t have to be heavy to stay unforgettable.",
+      },
+    ],
+    content: [
+      "Long before streaming algorithms served up ten-hour psychological puzzles, Saturday-night television ran on a much simpler promise: a black-and-red GMC Vandura screeching around a corner, a brassy Mike Post theme song, and four outlaws who could turn a barn full of scrap metal into an armored tank before the final commercial break.",
+      "Created by Stephen J. Cannell and Frank Lupo, The A-Team never pretended to be gritty realism. George Peppard’s John 'Hannibal' Smith—complete with silver hair, leather gloves, and a trademark cigar—treated every impossible rescue like a chess match he had already won three moves earlier.",
+      "Around him sat the sharpest character chemistry of the decade: Dirk Benedict’s Templeton 'Faceman' Peck talking his way past any velvet rope, Dwight Schultz’s 'Howling Mad' Murdock bringing pure cartoon anarchy, and Mr. T’s B.A. Baracus anchoring the screen with gold chains, a mohawk, and an immortal refusal to get on an airplane.",
+     "What made the show timeless wasn’t the explosions—half the charm was watching jeeps flip through the air while everyone walked away dusting off their jackets. It was the warmth of a found family that looked out for ordinary people when nobody else would.",
+      "Four decades later, 'I love it when a plan comes together' remains one of television’s finest closing lines—a reminder that great entertainment doesn’t always need to be heavy to stay unforgettable.",
+    ],
+  },
+    {
+    slug: "pierce-brosnan-why-hollywoods-ultimate-gentleman-never-goes-out-of-style",
+    sport: "Fame & Culture",
+    headline: "Why Pierce Brosnan Remains Hollywood’s Ultimate Gentleman—Three Decades After Redefining Cool",
+    summary: "From Remington Steele and GoldenEye to his sharp modern crime-drama renaissance, Pierce Brosnan’s effortless screen presence proves that classic charisma never expires.",
+    author: "QueCelebrity Desk",
+    publishedAt: "Dec 25, 2026",
+    readTime: "4 min read",
+    slides: [
+      {
+        tag: "THE TIMELESS APPEAL",
+        title: "Effortless Cool Without the Noise",
+        body: "Decades after his 1990s breakout, Pierce Brosnan still commands every frame with tailored poise and wry humor.",
+      },
+      {
+        tag: "THE BOND BENCHMARK",
+        title: "From Remington Steele to GoldenEye",
+        body: "After surviving a decade of near-misses, Brosnan stepped into the tuxedo in 1995 and modernized an icon.",
+      },
+      {
+        tag: "THE THIRD ACT",
+        title: "Silver-Haired Gravitas",
+        body: "From The Thomas Crown Affair to prestige crime drama, he turned maturity into his sharpest screen asset.",
+      },
+    ],
+    content: [
+      "Scroll through social media on any given week and a familiar sight keeps resurfacing across film clips, style boards, and red-carpet roundups: Pierce Brosnan stepping onto a premiere carpet in a razor-sharp suit, looking as effortlessly composed at seventy-three as he did stepping out of a Monte Carlo casino in 1995.",
+      "In an entertainment landscape obsessed with loud reinvention, Brosnan’s enduring appeal comes from doing the exact opposite. He has spent four decades perfecting a rare screen register—equal parts old-school tailoring, dry Irish wit, and a quiet edge that makes every scene feel weighted.",
+      "Long before GoldenEye revived the James Bond franchise for a new generation, Brosnan earned his stripes as the tuxedoed detective in Remington Steele, proving he could carry both light comedy and classic intrigue without breaking a sweat. When a scheduling twist famously delayed his 007 debut by nearly ten years, he waited it out and delivered one of the sharpest introductions in cinema history.",
+      "Even more impressive is what came after the tuxedo. Rather than clinging to a single signature role, Brosnan leaned straight into self-aware charm in The Thomas Crown Affair, embraced theatrical joy in Mamma Mia!, and quietly carved out a formidable late-career lane playing seasoned power brokers and silver-haired strategists in modern crime dramas.",
+      "Off screen, his grounded devotion to painting, ocean conservation, and a multi-decade marriage has only reinforced his standing as one of Hollywood’s genuine class acts—reminding modern audiences that true star power never has to shout to hold the room.",
+    ],
+  },
+    {
+    slug: "two-tables-one-world-summer-platters-vs-winter-cottage-pie",
+    sport: "At Home & Table",
+    headline: "Two Tables, One World: Why December Means Stone-Fruit Platters in Sydney and Cottage Pie in London",
+    summary: "Great global living refuses to follow a single hemisphere’s clock—pairing sun-drenched Southern summer boards with soul-warming Northern winter comfort classics like homemade vegetable soup and golden cottage pie.",
+    author: "QueCelebrity Desk",
+    publishedAt: "Dec 25, 2026",
+    readTime: "4 min read",
+    slides: [
+      {
+        tag: "DUAL-HEMISPHERE LIVING",
+        title: "One Date, Two Completely Different Cravings",
+        body: "While Brisbane and Auckland fire up the grill in 30-degree sunshine, New York and London reach for slow-simmered comfort.",
+      },
+      {
+        tag: "SOUTHERN SUMMER TABLE",
+        title: "Chilled Fruit, Sea Salt & Zero Oven Heat",
+        body: "Ripe white peaches, burrata, heirloom tomatoes, and crisp coastal whites turn warm evenings into effortless hosting.",
+      },
+      {
+        tag: "NORTHERN WINTER HEARTH",
+        title: "Homemade Vegetable Soup & Cottage Pie",
+        body: "Nothing beats a bubbling pot of winter root vegetables or golden-topped cottage pie when frost hits the window.",
+      },
+    ],
+    content: [
+      "Scroll through traditional lifestyle media in late December and you would think the entire planet was bundled in cashmere beside a roaring fireplace—or, come July, that everyone on earth was sipping iced spritzers by a pool.",
+      "In reality, half the world is always living the exact opposite season. While readers in Sydney, Brisbane, and Auckland spend December chasing ocean breezes and laying out chilled stone-fruit platters, readers in London, Toronto, and New York are craving deep, soul-warming winter food.",
+      "Celebrating both tables at once is what modern global living actually looks like. In the Southern Hemisphere, December hosting belongs to zero-oven abundance: sliced white peaches, fresh figs, cold prawns, crusty sourdough, and crisp chilled whites that let hosts stay outdoors with their guests.",
+      "Meanwhile, across the Northern Hemisphere—and for Southern readers already dreaming of their July winter reset—nothing beats the timeless comfort of a slow-simmered homemade vegetable soup loaded with herbs and root vegetables, followed by a golden, oven-baked cottage pie with crisp potato ridges.",
+      "Whether you are setting a sun-drenched deck table tonight or ladling hot soup into deep bowls against a winter chill, the best table in the world is simply the one matched to the sky outside your window.",
+    ],
+  },
+  {
+    slug: "do-it-in-a-day-sydney-auckland-fiji-vs-ocean-nomads",
+    sport: "Fame & Culture",
+    headline: "Do It in a Day: High-Speed City Hopping From Sydney to Fiji—And the Sea Nomads Who Live Without a Clock",
+    summary: "Two opposite ways to experience the Pacific: a rapid-fire 24-hour sprint through Sydney, Auckland, and Nadi paired with an unhurried deep dive alongside the world’s legendary ocean-dwelling freedivers.",
+    author: "QueCelebrity Desk",
+    publishedAt: "Dec 25, 2026",
+    readTime: "4 min read",
+    slides: [
+      {
+        tag: "THE SPRINT",
+        title: "24 Hours, One City, Zero Wasted Minutes",
+        body: "From dawn coffee on Sydney Harbour to Auckland’s volcanic peaks and Fiji’s coral lagoons, speed unlocks pure contrast.",
+      },
+      {
+        tag: "THE DEEP DIVE",
+        title: "Living on the Water With Ocean Nomads",
+        body: "Across Southeast Asia’s coral seas, Sama-Bajau sea nomads have spent generations mastering breath-hold ocean life.",
+      },
+      {
+        tag: "TWO SPEEDS OF TRAVEL",
+        title: "Fast Curiosity Meets Slow Immersion",
+        body: "The richest global journeys balance high-energy city discovery with total respect for cultures that measure time by the tide.",
+      },
+    ],
+    content: [
+      "Modern travel has split into two thrilling extremes: the high-tempo, single-day city blitz where every hour is packed with skyline views, street food, and harbor crossings—and the slow, deeply immersive expedition where schedules disappear completely.",
+      "Take the South Pacific triangle of Sydney, Auckland, and Fiji. Given just 24 hours in each stop, a focused traveler can watch sunrise light up the Sydney Opera House before catching an afternoon ferry across Auckland’s Waitemata Harbour, and touch down in Fiji in time for reef-side dusk.",
+      "Yet right alongside that fast-cut modern energy sits an older, slower way of moving through the ocean. Across the Coral Triangle of Southeast Asia, traditional Sama-Bajau sea-nomad communities have spent centuries living on stilt villages and wooden houseboats—developing extraordinary breath-hold freediving skills and an intimate, generational knowledge of marine ecosystems.",
+      "Watching those two worlds side by side reveals what makes travel unforgettable. A rapid-fire city sprint sharpens your appetite for the world’s pace and variety, while an unhurried cultural immersion reminds you how deeply humans can adapt to nature when they slow down.",
+      "Whether your next escape is a 24-hour Pacific layover sprint or a week spent learning from coastal communities, the best journeys always blend both speeds.",
+    ],
+  },
   {
     slug: "quiet-tailoring-global-red-carpet-shift-2027",
     sport: "Style & Runway",
@@ -246,137 +379,4 @@ export const ARTICLES: Article[] = [
       "It is the exact kind of cross-channel magic television rarely pulls off anymore—two buddies who defined cool on screen and accidentally left a permanent track on the family record player.",
     ],
   },
-   {
-    slug: "last-call-the-a-team-80s-saturday-night-tv-comfort",
-    sport: "Fame & Culture",
-    headline: "Last Call: Why The A-Team Turned a Black GMC Van and a Cigar Into Pure 80s Comfort Television",
-    summary: "Before prestige television demanded bleak antiheroes, Hannibal, Face, B.A., and Murdock proved that four renegades with a welding torch and a plan coming together was all Saturday night ever needed.",
-    author: "QueCelebrity Desk",
-    publishedAt: "Dec 25, 2026",
-    readTime: "3 min read",
-    slides: [
-      {
-        tag: "LAST CALL • ISSUE 03",
-        title: "Saturday Night Comfort TV",
-        body: "Before ten-hour streaming puzzles, a black-and-red GMC Vandura and a brassy theme song ruled the weekend.",
-      },
-      {
-        tag: "THE CREW",
-        title: "Four Icons, Zero Cynicism",
-        body: "Hannibal’s silver hair, Faceman’s charm, Murdock’s chaos, and B.A.’s gold chains created effortless chemistry.",
-      },
-      {
-        tag: "THE LEGACY",
-        title: "When a Plan Comes Together",
-        body: "Four decades later, The A-Team proves great television doesn’t have to be heavy to stay unforgettable.",
-      },
-    ],
-    content: [
-      "Long before streaming algorithms served up ten-hour psychological puzzles, Saturday-night television ran on a much simpler promise: a black-and-red GMC Vandura screeching around a corner, a brassy Mike Post theme song, and four outlaws who could turn a barn full of scrap metal into an armored tank before the final commercial break.",
-      "Created by Stephen J. Cannell and Frank Lupo, The A-Team never pretended to be gritty realism. George Peppard’s John 'Hannibal' Smith—complete with silver hair, leather gloves, and a trademark cigar—treated every impossible rescue like a chess match he had already won three moves earlier.",
-      "Around him sat the sharpest character chemistry of the decade: Dirk Benedict’s Templeton 'Faceman' Peck talking his way past any velvet rope, Dwight Schultz’s 'Howling Mad' Murdock bringing pure cartoon anarchy, and Mr. T’s B.A. Baracus anchoring the screen with gold chains, a mohawk, and an immortal refusal to get on an airplane.",
-     "What made the show timeless wasn’t the explosions—half the charm was watching jeeps flip through the air while everyone walked away dusting off their jackets. It was the warmth of a found family that looked out for ordinary people when nobody else would.",
-      "Four decades later, 'I love it when a plan comes together' remains one of television’s finest closing lines—a reminder that great entertainment doesn’t always need to be heavy to stay unforgettable.",
-    ],
-  },
-    {
-    slug: "pierce-brosnan-why-hollywoods-ultimate-gentleman-never-goes-out-of-style",
-    sport: "Fame & Culture",
-    headline: "Why Pierce Brosnan Remains Hollywood’s Ultimate Gentleman—Three Decades After Redefining Cool",
-    summary: "From Remington Steele and GoldenEye to his sharp modern crime-drama renaissance, Pierce Brosnan’s effortless screen presence proves that classic charisma never expires.",
-    author: "QueCelebrity Desk",
-    publishedAt: "Dec 25, 2026",
-    readTime: "4 min read",
-    slides: [
-      {
-        tag: "THE TIMELESS APPEAL",
-        title: "Effortless Cool Without the Noise",
-        body: "Decades after his 1990s breakout, Pierce Brosnan still commands every frame with tailored poise and wry humor.",
-      },
-      {
-        tag: "THE BOND BENCHMARK",
-        title: "From Remington Steele to GoldenEye",
-        body: "After surviving a decade of near-misses, Brosnan stepped into the tuxedo in 1995 and modernized an icon.",
-      },
-      {
-        tag: "THE THIRD ACT",
-        title: "Silver-Haired Gravitas",
-        body: "From The Thomas Crown Affair to prestige crime drama, he turned maturity into his sharpest screen asset.",
-      },
-    ],
-    content: [
-      "Scroll through social media on any given week and a familiar sight keeps resurfacing across film clips, style boards, and red-carpet roundups: Pierce Brosnan stepping onto a premiere carpet in a razor-sharp suit, looking as effortlessly composed at seventy-three as he did stepping out of a Monte Carlo casino in 1995.",
-      "In an entertainment landscape obsessed with loud reinvention, Brosnan’s enduring appeal comes from doing the exact opposite. He has spent four decades perfecting a rare screen register—equal parts old-school tailoring, dry Irish wit, and a quiet edge that makes every scene feel weighted.",
-      "Long before GoldenEye revived the James Bond franchise for a new generation, Brosnan earned his stripes as the tuxedoed detective in Remington Steele, proving he could carry both light comedy and classic intrigue without breaking a sweat. When a scheduling twist famously delayed his 007 debut by nearly ten years, he waited it out and delivered one of the sharpest introductions in cinema history.",
-      "Even more impressive is what came after the tuxedo. Rather than clinging to a single signature role, Brosnan leaned straight into self-aware charm in The Thomas Crown Affair, embraced theatrical joy in Mamma Mia!, and quietly carved out a formidable late-career lane playing seasoned power brokers and silver-haired strategists in modern crime dramas.",
-      "Off screen, his grounded devotion to painting, ocean conservation, and a multi-decade marriage has only reinforced his standing as one of Hollywood’s genuine class acts—reminding modern audiences that true star power never has to shout to hold the room.",
-    ],
-  },
-    {
-    slug: "two-tables-one-world-summer-platters-vs-winter-cottage-pie",
-    sport: "At Home & Table",
-    headline: "Two Tables, One World: Why December Means Stone-Fruit Platters in Sydney and Cottage Pie in London",
-    summary: "Great global living refuses to follow a single hemisphere’s clock—pairing sun-drenched Southern summer boards with soul-warming Northern winter comfort classics like homemade vegetable soup and golden cottage pie.",
-    author: "QueCelebrity Desk",
-    publishedAt: "Dec 25, 2026",
-    readTime: "4 min read",
-    slides: [
-      {
-        tag: "DUAL-HEMISPHERE LIVING",
-        title: "One Date, Two Completely Different Cravings",
-        body: "While Brisbane and Auckland fire up the grill in 30-degree sunshine, New York and London reach for slow-simmered comfort.",
-      },
-      {
-        tag: "SOUTHERN SUMMER TABLE",
-        title: "Chilled Fruit, Sea Salt & Zero Oven Heat",
-        body: "Ripe white peaches, burrata, heirloom tomatoes, and crisp coastal whites turn warm evenings into effortless hosting.",
-      },
-      {
-        tag: "NORTHERN WINTER HEARTH",
-        title: "Homemade Vegetable Soup & Cottage Pie",
-        body: "Nothing beats a bubbling pot of winter root vegetables or golden-topped cottage pie when frost hits the window.",
-      },
-    ],
-    content: [
-      "Scroll through traditional lifestyle media in late December and you would think the entire planet was bundled in cashmere beside a roaring fireplace—or, come July, that everyone on earth was sipping iced spritzers by a pool.",
-      "In reality, half the world is always living the exact opposite season. While readers in Sydney, Brisbane, and Auckland spend December chasing ocean breezes and laying out chilled stone-fruit platters, readers in London, Toronto, and New York are craving deep, soul-warming winter food.",
-      "Celebrating both tables at once is what modern global living actually looks like. In the Southern Hemisphere, December hosting belongs to zero-oven abundance: sliced white peaches, fresh figs, cold prawns, crusty sourdough, and crisp chilled whites that let hosts stay outdoors with their guests.",
-      "Meanwhile, across the Northern Hemisphere—and for Southern readers already dreaming of their July winter reset—nothing beats the timeless comfort of a slow-simmered homemade vegetable soup loaded with herbs and root vegetables, followed by a golden, oven-baked cottage pie with crisp potato ridges.",
-      "Whether you are setting a sun-drenched deck table tonight or ladling hot soup into deep bowls against a winter chill, the best table in the world is simply the one matched to the sky outside your window.",
-    ],
-  },
-  {
-    slug: "do-it-in-a-day-sydney-auckland-fiji-vs-ocean-nomads",
-    sport: "Fame & Culture",
-    headline: "Do It in a Day: High-Speed City Hopping From Sydney to Fiji—And the Sea Nomads Who Live Without a Clock",
-    summary: "Two opposite ways to experience the Pacific: a rapid-fire 24-hour sprint through Sydney, Auckland, and Nadi paired with an unhurried deep dive alongside the world’s legendary ocean-dwelling freedivers.",
-    author: "QueCelebrity Desk",
-    publishedAt: "Dec 25, 2026",
-    readTime: "4 min read",
-    slides: [
-      {
-        tag: "THE SPRINT",
-        title: "24 Hours, One City, Zero Wasted Minutes",
-        body: "From dawn coffee on Sydney Harbour to Auckland’s volcanic peaks and Fiji’s coral lagoons, speed unlocks pure contrast.",
-      },
-      {
-        tag: "THE DEEP DIVE",
-        title: "Living on the Water With Ocean Nomads",
-        body: "Across Southeast Asia’s coral seas, Sama-Bajau sea nomads have spent generations mastering breath-hold ocean life.",
-      },
-      {
-        tag: "TWO SPEEDS OF TRAVEL",
-        title: "Fast Curiosity Meets Slow Immersion",
-        body: "The richest global journeys balance high-energy city discovery with total respect for cultures that measure time by the tide.",
-      },
-    ],
-    content: [
-      "Modern travel has split into two thrilling extremes: the high-tempo, single-day city blitz where every hour is packed with skyline views, street food, and harbor crossings—and the slow, deeply immersive expedition where schedules disappear completely.",
-      "Take the South Pacific triangle of Sydney, Auckland, and Fiji. Given just 24 hours in each stop, a focused traveler can watch sunrise light up the Sydney Opera House before catching an afternoon ferry across Auckland’s Waitemata Harbour, and touch down in Fiji in time for reef-side dusk.",
-      "Yet right alongside that fast-cut modern energy sits an older, slower way of moving through the ocean. Across the Coral Triangle of Southeast Asia, traditional Sama-Bajau sea-nomad communities have spent centuries living on stilt villages and wooden houseboats—developing extraordinary breath-hold freediving skills and an intimate, generational knowledge of marine ecosystems.",
-      "Watching those two worlds side by side reveals what makes travel unforgettable. A rapid-fire city sprint sharpens your appetite for the world’s pace and variety, while an unhurried cultural immersion reminds you how deeply humans can adapt to nature when they slow down.",
-      "Whether your next escape is a 24-hour Pacific layover sprint or a week spent learning from coastal communities, the best journeys always blend both speeds.",
-    ],
-  },
-
 ];
